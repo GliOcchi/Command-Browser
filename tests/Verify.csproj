@@ -1,0 +1,17 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net8.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <RestorePackagesWithLockFile>true</RestorePackagesWithLockFile>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="../src/Filter.cs" Link="Filter.cs" />
+    <Compile Include="../src/InputPolicy.cs" Link="InputPolicy.cs" />
+    <Compile Include="../src/Effects.cs" Link="Effects.cs" />
+    <Compile Include="../src/SearchQuery.cs" Link="SearchQuery.cs" />
+    <Compile Include="../src/CompletionEngine.cs" Link="CompletionEngine.cs" />
+    <Compile Include="../src/HoverDelayPolicy.cs" Link="HoverDelayPolicy.cs" />
+    <PackageReference Include="Mono.Cecil" Version="0.11.4" />
+  </ItemGroup>
+</Project>

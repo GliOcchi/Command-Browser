@@ -1,0 +1,7 @@
+{
+  "name": "CommandBrowser",
+  "version_number": "0.2.6",
+  "website_url": "",
+  "description": "Compact manual Command search with has:effect filters, name/effect autocomplete and optional category buttons.",
+  "dependencies": ["bbepis-BepInExPack-5.4.2122"]
+}
